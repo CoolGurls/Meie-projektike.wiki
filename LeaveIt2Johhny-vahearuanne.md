@@ -9,7 +9,7 @@ Kasutaja loob sõbrale profiili, et vaadata teiste profiile.
 
 User storyga kaasnevad taskid koostasime tabelina. Sinna märkisime ära ka selle, kes, mida on teinud ja mille kallal töötame praegu. Kuna wikis ei saa tabelit koostada, lisan selle siia pildina.
 
-![](https://drive.google.com/drive/folders/0By0pE9foM4YPcHBZZWFTSm0tMFk)
+![](https://photos.google.com/search/_tra_/photo/AF1QipMwlqgOLv2vyPDnhggFvVEpKyB-eIRwmrGYxgUn)
 
 
 Algselt oli raskusi programmeerimiskeele valikuga, kuid nüüdseks oleme selle probleemi ületanud. Oleme läbi mõelnud oma veebirakenduse loogika ning ära teinud ka esialgse kujunduse. Samuti oleme terve tiimiga üles seadnud GitHub konto, Spring Booti ning Aurelia ning sõnastanud ka oma 5 _lean_ põhimõtet, mida grupitöös järgima hakkame.  Praegu oleme kõigi 1. iteratsiooniks püstitatud eesmärkidega ilusti graafikus.
