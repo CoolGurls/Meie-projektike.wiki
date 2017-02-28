@@ -8,6 +8,7 @@
 Kasutaja loob sõbrale profiili, et vaadata teiste profiile.
 
 User storyga kaasnevad taskid koostasime tabelina. Sinna märkisime ära ka selle, kes, mida on teinud ja mille kallal töötame praegu. Kuna wikis ei saa tabelit koostada, lisan selle siia pildina.
+
 ![](https://drive.google.com/drive/folders/0By0pE9foM4YPcHBZZWFTSm0tMFk)
 
 
