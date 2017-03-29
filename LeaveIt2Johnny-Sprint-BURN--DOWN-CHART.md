@@ -1,0 +1,1 @@
+Meie burn-down chart on nähtav lehel: https://drive.google.com/file/d/0By0pE9foM4YPdi10cUZDVXhhTFk/view?usp=sharing
