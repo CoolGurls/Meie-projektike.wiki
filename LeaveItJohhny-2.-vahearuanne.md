@@ -4,7 +4,7 @@
    Funktsionaalsuse lisamine ja kujunduse paremaks muutmine.
 
 # User story:
-Kasutaja loob profiili, et näha teiste veebilehe kasutajate profiile.
+Kasutaja loob profiili, et näha teiste veebilehe kasutajate profiile ja saata neile märguanne kohtumise kohta.
 
 # User storyga kaasnevad taskid:
 Ülesanne 1: Andmete salvestamine ja form-ist lugemine. Vastutaja: Sigrit/Kairit/Maarja-Liis Ajaline mahuhinnang: 12h Tehtud/tegemata: Pooleli Tähtaeg: 6.04
