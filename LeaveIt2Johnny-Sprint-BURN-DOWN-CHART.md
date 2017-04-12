@@ -1,1 +1,2 @@
-Meie burn-down chart on nähtav lehel: https://drive.google.com/file/d/0By0pE9foM4YPdi10cUZDVXhhTFk/view?usp=sharing
+Meie esialgne burn-down chart on nähtav lehel: https://drive.google.com/file/d/0By0pE9foM4YPdi10cUZDVXhhTFk/view?usp=sharing
+Iteratsiooni lõpu burn-down chart on nähtav lehel: https://drive.google.com/file/d/0By0pE9foM4YPdV9yS1U2ZHl5MXM/view?usp=sharing
