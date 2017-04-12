@@ -11,7 +11,7 @@ Kasutaja loob profiili, et näha teiste veebilehe kasutajate profiile ja võtta 
 
 **Ülesanne 2:** Andmete kuvamine profiilidena. Vastutaja: Sigrit/Kairit/Maarja-Liis Tehtud/tegemata: Tehtud Tähtaeg: 9.04
 
-# Kommentaarid töö kulgemise kohta
+# Kommentaarid töö kulgemise kohta:
 
 Taskide vastutajateks/tegijateks oleme me kõik, sest teeme tiimitööd ja koodikirjutamist enamasti koos.
 
