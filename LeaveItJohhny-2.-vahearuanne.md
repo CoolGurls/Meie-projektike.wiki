@@ -12,7 +12,7 @@ Kasutaja loob profiili, et näha teiste veebilehe kasutajate profiile ja võtta 
 
 # Kommentaarid töö kulgemise kohta
 
-Taskide vastutajateks/tegijateks olememe me kõik, sest teeme tiimitööd ja koodikirjutamist enamasti koos.
+Taskide vastutajateks/tegijateks oleme me kõik, sest teeme tiimitööd ja koodikirjutamist enamasti koos.
 
 Jäime eelmise iteratsiooniga veidike graafikust maha ning selle võrra pidime rohkem tööd tegema käesolevas iteratsioonis. Alguses kulutasime liigselt aega, et keskkondi toimima saada. Vaadatasime videoid uuesti ja uuesti, kuid ei saanud neist kohe täielikult abi. Sest ei saanud oma programmi õigesti jooksma Aurelia ja SpringBooti framework-idega. Samal ajal aga kirjutasime ning muutsime koodi nii back-, kui ka frontendis ning kui frameworkid lõpuks viimase nädala jooksul toimima saime, oli enamus tööst juba tehtud. Tänu sellele jõudsime oma eesmärgid iteratsiooni lõpuks valmis. Meil on töötav front- ja backend ning ühendus andmebaasiga.
 
