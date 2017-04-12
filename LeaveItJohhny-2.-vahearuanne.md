@@ -1,4 +1,4 @@
-# Püstitatud eesmärgid  2. iteratsiooniks
+# Püstitatud eesmärgid  2. iteratsiooniks:
    Väljavalituga kontakti loomine.
    Profiilide salvestamine ja kuvamine.
    Funktsionaalsuse lisamine ja kujunduse paremaks muutmine.
@@ -7,8 +7,8 @@
 Kasutaja loob profiili, et näha teiste veebilehe kasutajate profiile ja võtta nendega edaspidi ühendust Facebookis.
 
 # User storyga kaasnevad taskid:
-Ülesanne 1: Andmete salvestamine ja vormist lugemine. Vastutaja: Sigrit/Kairit/Maarja-Liis Ajaline mahuhinnang: 12h Tehtud/tegemata: Tehtud Tähtaeg: 8.04
-Ülesanne 2: Andmete kuvamine profiilidena. Vastutaja: Sigrit/Kairit/Maarja-Liis Tehtud/tegemata: Tehtud Tähtaeg: 9.04
+**Ülesanne 1:** Andmete salvestamine ja vormist lugemine. Vastutaja: Sigrit/Kairit/Maarja-Liis Ajaline mahuhinnang: 12h Tehtud/tegemata: Tehtud Tähtaeg: 8.04
+**Ülesanne 2:** Andmete kuvamine profiilidena. Vastutaja: Sigrit/Kairit/Maarja-Liis Tehtud/tegemata: Tehtud Tähtaeg: 9.04
 
 # Kommentaarid töö kulgemise kohta
 
