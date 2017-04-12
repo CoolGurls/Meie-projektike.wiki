@@ -8,6 +8,7 @@ Kasutaja loob profiili, et näha teiste veebilehe kasutajate profiile ja võtta 
 
 # User storyga kaasnevad taskid:
 **Ülesanne 1:** Andmete salvestamine ja vormist lugemine. Vastutaja: Sigrit/Kairit/Maarja-Liis Ajaline mahuhinnang: 12h Tehtud/tegemata: Tehtud Tähtaeg: 8.04
+
 **Ülesanne 2:** Andmete kuvamine profiilidena. Vastutaja: Sigrit/Kairit/Maarja-Liis Tehtud/tegemata: Tehtud Tähtaeg: 9.04
 
 # Kommentaarid töö kulgemise kohta
