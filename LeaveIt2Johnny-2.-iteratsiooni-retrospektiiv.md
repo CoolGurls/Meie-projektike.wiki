@@ -1,4 +1,4 @@
-# Teise iteratsiooni retrospektiiv
+## Teise iteratsiooni retrospektiiv
 
 ****Teiseks iteratsiooniks püstitatud eesmärgid
 * Parem eesmärkide ja tööde jaotus
