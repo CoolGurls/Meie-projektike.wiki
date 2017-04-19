@@ -1,6 +1,6 @@
 ## Teise iteratsiooni retrospektiiv
 
-****Teiseks iteratsiooniks püstitatud eesmärgid
+**Teiseks iteratsiooniks püstitatud eesmärgid**
 * Parem eesmärkide ja tööde jaotus
 * Iseseisva töö hulga suurendamine
 * Konsulteerimine teiste tiimidega
