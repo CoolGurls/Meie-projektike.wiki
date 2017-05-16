@@ -1,0 +1,9 @@
+Korraldasime küsitluse, mis hõlmas endas 100 inimese arvamust nii meie idee kui teostuse kohta. Valimi moodustasid 18 kuni 30 aastased noored inimesed Tallinnast, Tartust ja Valgast.
+
+Idee oli luua kohtingusait, kus mitte vallalised ise, vaid just nende lähim sõber valib välja ideaalse kandidaadi teiste samanäoliste profiilide hulgast ning seatakse üles pimekohting. Me lõime lihtsa vormi, mille siis sõber peaks ära täitma ning juba ongi sõbraprofiil üleval. Küsitlusele vastanutest 77% pidasid meie konto loomise süsteemi, antud väljade täitmist, arusaadavaks. Samas tõi üks vastaja hilisemas kommentaaris välja, et probleemiks võib inimestele osutuda see, et kõik ei tea mis on URL (vorm sätestab ka Facebooki URLi sisestamist). Sellegipoolest peame enam kui kolmandiku hinnangut, et profiili loomine on arusaadav, heaks.
+Testisime ka funkstiooni “Kasutaja kuvamine”, kus uurisime, kas valiku sooritamiseks on piisavalt infot. 38% inimestest ei saanud väljastatavast infost piisavalt valiku tegemiseks. Suurima osakaaluga, 40% vastanutest, leidis, et saab keskmiselt infot ning ülejäänud 21 inimest hindasid süsteemi väga arusaadavaks ning info hulka piisavaks. 
+
+Saime ka palju tagasiside kujundusele, mis oli enamasti kahjuks negatiivne, kuid kuna see pole meie prioriteediks kunagi olnud, siis jääb see hilisemaks analüüsiks.
+
+Küsitluse käigus viisime läbi ka ärianalüüsi, mille tulemused ei olnud kiita: inimesed ei taha usaldada oma sõpru enesele kaaslase leidmisel. Enamus inimestest, kolmkümmend, hindasid seda madalaima hindega üks ning ainult 12 oleksid valmis end selle idee rüppe usaldama. 100st oleks meie saiti kasutama altid 46 inimest, kellest siis suurim osa sooviks luua profiili mõnele oma sõbrale ja 14,3% ootab, et neile luuakse profiil.
+Ärilise analüüsi ebaedus võib ka osaliseks pidada seda, et kõikidest vastanutest ainult 48% määrasid oma suhtestaatuse vallaliseks.
